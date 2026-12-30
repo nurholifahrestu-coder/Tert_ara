@@ -1,0 +1,5 @@
+# Jangan commit nilai rahasia.
+# Isi melalui Cloudflare Worker secrets saat integrasi OAuth diaktifkan.
+ALLOWED_GOOGLE_EMAIL=
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
