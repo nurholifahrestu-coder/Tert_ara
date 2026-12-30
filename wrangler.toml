@@ -1,0 +1,12 @@
+name = "tert-ara"
+main = "worker/index.ts"
+compatibility_date = "2024-12-30"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[vars]
+APP_NAME = "TERTARA"
+APP_ENV = "production"
